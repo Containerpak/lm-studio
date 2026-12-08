@@ -4,7 +4,7 @@
   "name": "LM Studio",
   "description": "Run local language models from a desktop application.",
   "version": "0.4.24+1",
-  "image": "ghcr.io/containerpak/lm-studio@sha256:f45d34f1cf66ffc5353e5265a0048ede9c93823807f72c548e5acd6c39d61d7a",
+  "image": "ghcr.io/containerpak/lm-studio@sha256:ce8d0a351d2599da41ba30dd95f827e8018d35a812f830544796a3009f1a33b9",
   "runtime_sources": [
     {
       "name": "LM-Studio-0.4.24-1-x64.deb",
